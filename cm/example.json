@@ -1,0 +1,39 @@
+{
+  "product": "RTS-Signal-Feeds",
+  "maximum_yen": [30000, 32000],
+  "fixed_yen": 25000,
+  "parking_yen": [0, 500, null, 0],
+  "dates": ["12/07", "12/08", "12/09", "12/10"],
+  "ja": {
+    "label": "架空の介護求人",
+    "headline": "夜勤の報酬、上がった？",
+    "cap": "報酬上限",
+    "condition": "応募の条件は「駐車場無料」",
+    "fixed": "確定報酬は変わらず。",
+    "change": "駐車場は無料から{fee}に。",
+    "net": "駐車代を引くと",
+    "out": "「駐車場無料」を満たさず候補外。",
+    "summary": "求人の何が変わった？",
+    "detail": "駐車料金と応募候補の推移",
+    "status": ["候補", "候補外", "要確認", "候補に復帰"],
+    "unknown": "記載なし",
+    "tagline": "保存した条件で、前回と比較。",
+    "sign": "駐 車 料 金"
+  },
+  "en": {
+    "label": "Fictional care job",
+    "headline": "A better-paying shift?",
+    "cap": "Pay ceiling",
+    "condition": "One requirement: free parking.",
+    "fixed": "Confirmed pay is unchanged.",
+    "change": "Parking went from ¥0 to {fee}.",
+    "net": "After parking",
+    "out": "No free parking. Off the shortlist.",
+    "summary": "What changed?",
+    "detail": "Parking fee and shortlist status",
+    "status": ["Eligible", "Excluded", "Check needed", "Eligible again"],
+    "unknown": "Not listed",
+    "tagline": "Compare each update to your saved rules.",
+    "sign": "P A R K I N G"
+  }
+}
