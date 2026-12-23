@@ -1,0 +1,6 @@
+__pycache__/
+.work/
+*.rgb
+*.mp4
+glyphs.bin
+night
